@@ -24,6 +24,10 @@ Hello! I'm **Mohammad Affan**, a passionate developer who loves creating and exp
 
 ## Skills & Technologies
 
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode&theme=dark" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode,mysql,mongodb&theme=dark" />
+
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode&theme=dark" />
