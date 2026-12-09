@@ -18,29 +18,22 @@ Dream Big, Build Bigger
 Hello! I'm **Mohammad Affan**, a passionate developer who loves creating and exploring technology.
 
 - Full Stack Development.
+- Love creative UI and 3D designs.
 - Exploring Artificial Intelligence and Machine Learning.
 - Always learning new technologies.
 - Working towards building amazing projects.
 
 ## Skills & Technologies
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode&theme=dark" />
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode,mysql,mongodb&theme=dark" />
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,react,git,github,vscode,mysql,mongodb&theme=dark" />
 
 </div>
 
 ## GitHub Statistics
 
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=affuans8953-arch&show_icons=true&theme=tokyonight&hide_border=true&title_color=9B72F2&icon_color=00D4FF"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=affuans8953-arch&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=affuans8953-arch&theme=tokyonight&hide_border=true"/>
 
