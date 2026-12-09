@@ -17,8 +17,7 @@ Dream Big, Build Bigger
 
 Hello! I'm **Mohammad Affan**, a passionate developer who loves creating and exploring technology.
 
-- Interested in Full Stack Development.
-- Love creative UI and 3D designs.
+- Full Stack Development.
 - Exploring Artificial Intelligence and Machine Learning.
 - Always learning new technologies.
 - Working towards building amazing projects.
